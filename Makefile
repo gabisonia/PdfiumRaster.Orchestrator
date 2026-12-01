@@ -139,15 +139,12 @@ verify-package: $(PACKAGE)
 		esac; \
 		require_entry "tools/$$rid/$$worker"; \
 	done; \
-	nuspec="$$(unzip -p "$(PACKAGE)" PdfiumRaster.Orchestrator.nuspec)"; \
-	if ! grep -Eq 'id="PdfiumRaster" version="\[2\.0\.9, ?3\.0\.0\)"' <<<"$$nuspec"; then \
-		echo 'The PdfiumRaster dependency range is missing or unexpected.' >&2; \
-		exit 1; \
-	fi; \
 	echo "Verified required assets in $(PACKAGE)."
 	@set -euo pipefail; \
+	packages=("$(PACKAGE)"); \
 	for rid in $(WORKER_RIDS); do \
 		package="$(ARTIFACTS_DIR)/PdfiumRaster.Orchestrator.$$rid.$(PACKAGE_VERSION).nupkg"; \
+		packages+=("$$package"); \
 		if [[ ! -f "$$package" ]]; then echo "RID package is missing: $$package" >&2; exit 1; fi; \
 		entries="$$(unzip -Z1 "$$package")"; \
 		for entry in README.md CHANGELOG.md lib/netstandard2.1/PdfiumRaster.Orchestrator.dll lib/netstandard2.1/PdfiumRaster.Orchestrator.xml "buildTransitive/PdfiumRaster.Orchestrator.$$rid.targets"; do \
@@ -157,9 +154,8 @@ verify-package: $(PACKAGE)
 		if ! grep -Fqx "tools/$$rid/$$worker" <<<"$$entries"; then echo "Worker is missing from $$package" >&2; exit 1; fi; \
 		worker_count="$$(grep -Ec '^tools/.*/PdfiumRaster\.Orchestrator\.Worker(\.exe)?$$' <<<"$$entries")"; \
 		if [[ "$$worker_count" -ne 1 ]]; then echo "$$package must contain exactly one worker, found $$worker_count" >&2; exit 1; fi; \
-		nuspec="$$(unzip -p "$$package" '*.nuspec')"; \
-		if ! grep -Eq 'id="PdfiumRaster" version="\[2\.0\.9, ?3\.0\.0\)"' <<<"$$nuspec"; then echo "PdfiumRaster dependency range is unexpected in $$package" >&2; exit 1; fi; \
 	done; \
+	python3 eng/verify-package-dependency.py "$${packages[@]}"; \
 	echo 'Verified all RID-specific packages.'
 
 smoke-package: $(PACKAGE)

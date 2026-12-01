@@ -3,7 +3,8 @@
 PdfiumRaster.Orchestrator releases independently from PdfiumRaster. Its centrally managed `PdfiumRaster` dependency
 range is the compatibility contract and must be reviewed whenever either package changes its public API.
 When updating that range, regenerate every solution lock file with `dotnet restore PdfiumRaster.Orchestrator.slnx
---force-evaluate`, update the range checks in `make verify-package`, and align the dependency range in `README.md`.
+--force-evaluate` and align the dependency range in `README.md`. `make verify-package` uses Python 3 to compare
+the range in every packaged manifest with the version in `Directory.Packages.props`.
 Confirm that `dotnet restore PdfiumRaster.Orchestrator.slnx --locked-mode` succeeds before committing the lock files,
 including those for the worker, fake worker, tests, benchmarks, and samples.
 
