@@ -54,18 +54,18 @@
       },
       "PdfiumRaster": {
         "type": "Direct",
-        "requested": "[2.0.9, 3.0.0)",
-        "resolved": "2.0.9",
-        "contentHash": "scfhpYJgWQYFqw/eMMuq7EL1I4/OTdQ0kGhjzlHNCNovrDEFGORP1JItBTNNOlnjO9fx1+YGJqcSVI3s2jSZcg==",
+        "requested": "[2.0.10, 3.0.0)",
+        "resolved": "2.0.10",
+        "contentHash": "+qDRrGj4BEVswNLPiDAW5zZa3QyTYxz4MfBjjVgYarjEwwtgHMYUee6Lyta6MhNLNGr7CTEDGAOesNOwYKFA+g==",
         "dependencies": {
-          "SkiaSharp": "4.156.1",
-          "SkiaSharp.NativeAssets.Linux.NoDependencies": "4.156.1",
-          "SkiaSharp.NativeAssets.Win32": "4.156.1",
-          "SkiaSharp.NativeAssets.macOS": "4.156.1",
+          "SkiaSharp": "4.158.0",
+          "SkiaSharp.NativeAssets.Linux.NoDependencies": "4.158.0",
+          "SkiaSharp.NativeAssets.Win32": "4.158.0",
+          "SkiaSharp.NativeAssets.macOS": "4.158.0",
           "System.Threading.Channels": "11.0.0",
-          "bblanchon.PDFium.Linux": "159.0.8152",
-          "bblanchon.PDFium.Win32": "159.0.8152",
-          "bblanchon.PDFium.macOS": "159.0.8152"
+          "bblanchon.PDFium.Linux": "160.0.8179",
+          "bblanchon.PDFium.Win32": "160.0.8179",
+          "bblanchon.PDFium.macOS": "160.0.8179"
         }
       },
       "System.Diagnostics.DiagnosticSource": {
@@ -86,18 +86,18 @@
       },
       "bblanchon.PDFium.Linux": {
         "type": "Transitive",
-        "resolved": "159.0.8152",
-        "contentHash": "XLD3N+qURdAP2c6HDGCH8eW36FTm2YJZh5rL6c/Xoby5+98qDpH5QEpNMlATBfKzbpJ41rEWzDGVf4i8yz06dg=="
+        "resolved": "160.0.8179",
+        "contentHash": "phqQqQz6Sw4u4w70v3RZax3VH6si3GWZGRB/33NLnpaSHTCEkwTIA8n+fXLzn9g7RSLykoEWIJO8n2W4ZLKqaw=="
       },
       "bblanchon.PDFium.macOS": {
         "type": "Transitive",
-        "resolved": "159.0.8152",
-        "contentHash": "nNlN8QNOkAAKz8abdhJXplHainQAxsmktFCYlQyUNugIScP07kBePWH8mXnQUxuBTPDW4VZ9GM+I4aSDWg/bGg=="
+        "resolved": "160.0.8179",
+        "contentHash": "+eeNv4UfjJowjvaUDRCbZABdL2y7KKqHMyc0sT2ZSn9lTkAJMOZEhmePwkUHjq4d2TKKpRQoOf6ohZOQd44n7g=="
       },
       "bblanchon.PDFium.Win32": {
         "type": "Transitive",
-        "resolved": "159.0.8152",
-        "contentHash": "Dj8EHcctUC85vif7TwsHqYAN86z5JrbgGEAiWTT7VarOZVKZkCk3/3dNkCj13U9KhIo0OStmq/cPhmW+Q/oKcQ=="
+        "resolved": "160.0.8179",
+        "contentHash": "ZH8/nV9zqu3WpKq3A4LsW9EiYo/sEtLckDHEdW7IzJvuvx/Wp/rPFp+izSXOhMb803VhIuMTBSnhezka29sPyQ=="
       },
       "Microsoft.Bcl.AsyncInterfaces": {
         "type": "Transitive",
@@ -158,28 +158,28 @@
       },
       "SkiaSharp": {
         "type": "Transitive",
-        "resolved": "4.156.1",
-        "contentHash": "DFlbYk/Rxnqm+UM/EaynxLlucc07+fuWzT84KsyT8aCDAT1PZOPlp5eATD7eYczTgV771bnxQKSrLbNmUCaSLQ==",
+        "resolved": "4.158.0",
+        "contentHash": "EcQW2hYO9N23HaU3JbuqLJOsowxt9uJBBTUvQK9hNvs+sJOz17IBE6gpd5L8R6RcbvalbuRtI4WslZSfS/edVQ==",
         "dependencies": {
-          "SkiaSharp.NativeAssets.Win32": "4.156.1",
-          "SkiaSharp.NativeAssets.macOS": "4.156.1",
+          "SkiaSharp.NativeAssets.Win32": "4.158.0",
+          "SkiaSharp.NativeAssets.macOS": "4.158.0",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
       },
       "SkiaSharp.NativeAssets.Linux.NoDependencies": {
         "type": "Transitive",
-        "resolved": "4.156.1",
-        "contentHash": "p7LcHVbwsLOmvugPySgjA/ncq/BFap1MMbRs1u119PD8ZYFZYWaFS7MIT1e6ObwJGkJ9HVV9lEvugt30IjmFOA=="
+        "resolved": "4.158.0",
+        "contentHash": "LKlvs3hQ5i3YlrWnXZEbDaC45BmglLDCH5CQJ3CeAzRiYmrAzw9+86yykh2yrLiKtRhVhdEgcmb+E8b8yRHksQ=="
       },
       "SkiaSharp.NativeAssets.macOS": {
         "type": "Transitive",
-        "resolved": "4.156.1",
-        "contentHash": "c05wS/CpRum9JKzk77bXrUsBdxIhv4QBk+sbE3nlEfoEV53Uq9VY4yxuae20lO42kE8PoLShuh6dbbvRrE4/iw=="
+        "resolved": "4.158.0",
+        "contentHash": "KldVRYCbwIQtAfUyGGKnkPeGYZohvRikZI0sHe9f4QxN0LtKqn70j4GB4diEVcfpO5/Tt3+H/aIqUCZ1wRgTdg=="
       },
       "SkiaSharp.NativeAssets.Win32": {
         "type": "Transitive",
-        "resolved": "4.156.1",
-        "contentHash": "BFSUQxmxG9KI2UV7MW1Xb4XhCLSB7Rwsg9E94KelNi8L6ptGXnHIOm3yqU/y3djwg4ZNiBWhOB8XAGUVaF9LuA=="
+        "resolved": "4.158.0",
+        "contentHash": "7+7mqPOFD8oINjuVHS358PpOX2yERNnBZbQDFhPeHxEYLpOmMEaO+k7XzKdhPEUiPRZtLvf3RmG1xJRaAaEUZw=="
       },
       "System.Buffers": {
         "type": "Transitive",
