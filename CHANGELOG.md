@@ -3,6 +3,17 @@
 All notable changes to PdfiumRaster.Orchestrator are documented here. The project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.3 - 2026-12-10
+
+### Fixed
+
+- Honor cancellation before yielding a buffered page from `RenderPagesStreamAsync`.
+
+### Changed
+
+- Raise the minimum compatible `PdfiumRaster` version from 2.0.7 to 2.0.10.
+- Update the Microsoft.Extensions dependencies, `System.Diagnostics.DiagnosticSource`, and `System.Threading.Channels` to 11.0.1.
+
 ## 1.1.2 - 2026-11-04
 
 ### Changed
